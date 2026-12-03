@@ -1,6 +1,7 @@
 # Dessert Finder
 
 Flutter app that suggests recipes from the ingredients in your fridge.
+
 Team : Hiba Zakaria , Mariam Dawali
 
 ## Getting Started
