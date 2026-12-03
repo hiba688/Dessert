@@ -1,6 +1,7 @@
-# flutter_application_1
+# Dessert Finder
 
-A new Flutter project.
+Flutter app that suggests recipes from the ingredients in your fridge.
+Team : Hiba Zakaria , Mariam Dawali
 
 ## Getting Started
 
